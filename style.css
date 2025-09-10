@@ -1,0 +1,41 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: bisque;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.7;
+    color: black;
+}
+h2{
+    color: aquamarine;
+    border-bottom: 2px; stop-color: azure;
+    padding-bottom: 5px;
+
+}
+img{
+    display: inline;
+    margin: 15px outo;
+    border-radius: 50px;
+    border: 3px solid salmon;
+}
+p{
+    font-size: 14px;
+    margin: 10px 0;
+
+}
+p:first-of-type{
+    font: optional;
+    font-size: 18px;
+    color: black;
+}
+body{
+    max-width: 700px;
+    margin: outo;
+    background: beige;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 13pc; color: antiquewhite;
+}
+.body{
+    text-align: center;
+}
